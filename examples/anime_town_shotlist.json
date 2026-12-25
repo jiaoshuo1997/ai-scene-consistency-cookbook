@@ -1,0 +1,9 @@
+{
+  "stage_id": "anime_coastal_classroom_v1",
+  "aspect_ratio": "16:9",
+  "shots": [
+    { "id": "cam01", "role": "classroom_wide", "lens_mm": 24, "yaw_deg": 0 },
+    { "id": "cam02", "role": "180_rear_lockers", "lens_mm": 28, "yaw_deg": 180 },
+    { "id": "cam03", "role": "sunset_window_desk_close", "lens_mm": 50, "yaw_deg": 65 }
+  ]
+}

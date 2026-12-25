@@ -1,0 +1,12 @@
+{
+  "stage_id": "cliff_gallery_v1",
+  "aspect_ratio": "16:9",
+  "shots": [
+    { "id": "cam01", "role": "establishing_wide", "lens_mm": 25, "yaw_deg": 0 },
+    { "id": "cam02", "role": "atrium_gallery_wall", "lens_mm": 23, "yaw_deg": 45 },
+    { "id": "cam03", "role": "atrium_180_reverse_pool", "lens_mm": 23, "yaw_deg": 225 },
+    { "id": "cam04", "role": "2f_bay_lounge", "lens_mm": 23, "yaw_deg": 35 },
+    { "id": "cam05", "role": "2f_180_reverse_library", "lens_mm": 23, "yaw_deg": 215 },
+    { "id": "cam06", "role": "firepit_low_angle_up", "lens_mm": 22, "yaw_deg": 180 }
+  ]
+}
